@@ -1,0 +1,26 @@
+# Dependencies and local artifacts
+node_modules/
+*.tgz
+*.tar.gz
+*.zip
+*.log
+.DS_Store
+
+# Account credentials and runtime configuration
+.env
+.env.*
+!.env.example
+config.json
+secrets.json
+*.pem
+*.key
+
+# Local development
+coverage/
+.nyc_output/
+
+.npmrc
+accessories/
+persist/
+backups/
+*.backup

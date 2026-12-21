@@ -1,0 +1,50 @@
+{
+  "pluginAlias": "SenzWifi",
+  "pluginType": "platform",
+  "singular": true,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string",
+        "default": "SENZ WiFi",
+        "title": "Thermostat Name",
+        "description": "Name displayed in Homebridge and HomeKit."
+      },
+      "email": {
+        "type": "string",
+        "title": "SENZ-WIFI account email"
+      },
+      "password": {
+        "type": "string",
+        "title": "SENZ-WIFI password",
+        "format": "password"
+      },
+      "serialNumber": {
+        "type": "string",
+        "title": "Thermostat serial number (optional if only one)"
+      },
+      "awayTemperature": {
+        "type": "number",
+        "default": 11,
+        "minimum": 5,
+        "maximum": 35
+      },
+      "pollSeconds": {
+        "type": "integer",
+        "default": 60,
+        "minimum": 30,
+        "maximum": 3600
+      },
+      "timeZone": {
+        "type": "string",
+        "title": "Thermostat Time Zone",
+        "description": "Optional IANA time zone for schedules and Boost. Defaults to the Homebridge server's time zone."
+      }
+    },
+    "required": [
+      "email",
+      "password"
+    ]
+  }
+}

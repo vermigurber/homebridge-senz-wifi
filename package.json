@@ -1,0 +1,44 @@
+{
+  "name": "homebridge-senz-wifi",
+  "version": "0.5.2",
+  "description": "Unofficial Homebridge plugin for Raychem T2 / SENZ WiFi floor-heating thermostats",
+  "type": "module",
+  "main": "./index.js",
+  "files": [
+    "index.js",
+    "config.schema.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vermigurber/homebridge-senz-wifi.git"
+  },
+  "homepage": "https://github.com/vermigurber/homebridge-senz-wifi#readme",
+  "bugs": {
+    "url": "https://github.com/vermigurber/homebridge-senz-wifi/issues"
+  },
+  "license": "MIT",
+  "keywords": [
+    "homebridge-plugin",
+    "homebridge",
+    "senz",
+    "raychem",
+    "floor-heating",
+    "thermostat",
+    "supports-hap"
+  ],
+  "engines": {
+    "node": "^22.12.0 || ^24.0.0 || ^26.0.0",
+    "homebridge": "^2.0.0"
+  },
+  "scripts": {
+    "check": "node --check index.js",
+    "test": "node --test"
+  },
+  "displayName": "SENZ WiFi",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
